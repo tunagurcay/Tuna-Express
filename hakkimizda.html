@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="page.title.about">Hakkımızda — TUNA EXPRESS</title>
+  <meta name="description" content="TUNA EXPRESS hakkında: 2011'den bu yana 6 kıtada 48 dağıtım merkezi ve 120+ ülkeye güvenilir uluslararası lojistik çözümleri." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%23161A22'/><text x='32' y='42' font-family='Arial,sans-serif' font-size='22' font-weight='800' fill='%23C8102E' text-anchor='middle'>TN</text></svg>" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function() {
+      try {
+        var ls = null, wn = null;
+        try { ls = JSON.parse(localStorage.getItem('tuna_prefs_v1')); } catch (e) {}
+        if (window.name && window.name.indexOf('TUNA_PREFS:') === 0) {
+          try { wn = JSON.parse(window.name.slice(11)); } catch (e) {}
+        }
+        var best = (ls && wn) ? (wn.ts > ls.ts ? wn : ls) : (wn || ls);
+        var theme = (best && best.theme) || localStorage.getItem('tuna_theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (theme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+        if (best && best.lang) document.documentElement.setAttribute('lang', best.lang);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/i18n.js" defer></script>
+  <script src="js/fx.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="nav-logo">TUNA <span>EXPRESS</span></a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Ana Sayfa</a></li>
+          <li><a href="hakkimizda.html" class="nav-link active">Hakkımızda</a></li>
+          <li><a href="teklif.html" class="nav-link">Fiyat Teklifi</a></li>
+          <li><a href="iletisim.html" class="nav-link">İletişim</a></li>
+          <li class="mobile-only"><a href="#login" class="nav-link" id="mobileLoginBtn">Giriş Yap</a></li>
+          <li class="mobile-only"><a href="#register" class="nav-link" id="mobileRegisterBtn">Hesap Oluştur</a></li>
+          <li class="mobile-only mobile-controls-item">
+            <div class="mobile-controls">
+              <div class="mobile-lang-group">
+                <button type="button" class="mobile-lang-btn active" data-lang="tr">TR</button>
+                <button type="button" class="mobile-lang-btn" data-lang="en">EN</button>
+                <button type="button" class="mobile-lang-btn" data-lang="ja">JA</button>
+              </div>
+              <button type="button" class="mobile-theme-btn" id="mobileThemeToggle" aria-label="Tema değiştir">
+                <svg class="theme-icon-light" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                <svg class="theme-icon-dark" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+              </button>
+            </div>
+          </li>
+        </ul>
+        <div class="nav-actions">
+          <div class="lang-selector" id="langSelector">
+            <button class="lang-btn" id="langBtn" aria-label="Dil seçin">
+              <img src="images/flag-tr.png" alt="TR" class="lang-flag" id="langCurrentFlag" />
+              <span id="langCurrentCode">TR</span>
+              <svg class="lang-arrow" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="lang-dropdown" id="langDropdown">
+              <button class="lang-option active" data-lang="tr" data-label="TR">
+                <img src="images/flag-tr.png" alt="Türkçe" class="lang-flag" />
+                <span>Türkçe</span>
+              </button>
+              <button class="lang-option" data-lang="en" data-label="EN">
+                <img src="images/flag-gb.png" alt="English" class="lang-flag" />
+                <span>English</span>
+              </button>
+              <button class="lang-option" data-lang="ja" data-label="JA">
+                <img src="images/flag-jp.png" alt="日本語" class="lang-flag" />
+                <span>日本語</span>
+              </button>
+            </div>
+          </div>
+          <button class="theme-toggle" id="themeToggle" aria-label="Tema değiştir">
+            <svg class="theme-icon-light" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+            <svg class="theme-icon-dark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </button>
+          <a href="index.html#tracking" class="nav-track-btn">Kargo Takip</a>
+          <a href="#login" class="nav-auth-link" id="openLoginBtn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            Giriş Yap
+          </a>
+          <a href="#register" class="nav-register-btn" id="openRegisterBtn">Hesap Oluştur</a>
+          <a href="teklif.html" class="nav-quote-btn" id="openQuoteBtn">Fiyat Teklifi Al</a>
+        </div>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Menüyü aç veya kapat">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-content">
+          <span class="section-label section-label-light" data-i18n="about.hero.label">HAKKIMIZDA</span>
+          <h1 data-i18n="about.hero.title">Kurumsal Lojistikte 15+ Yıllık Güven ve Teknoloji.</h1>
+          <p data-i18n="about.hero.desc">2011 yılında İstanbul'da kurulan TUNA EXPRESS, bugün Avrupa, Asya ve Amerika hattında 120'den fazla ülkeye kesintisiz hava, kara ve deniz taşımacılığı sunan global bir lojistik markasıdır.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label" data-i18n="about.values.label">DEĞERLERİMİZ VE YAKLAŞIMIMIZ</span>
+          <h2 data-i18n="about.values.title">Her Gönderide Şeffaflık ve Dakiklik.</h2>
+          <p data-i18n="about.values.desc">Dijital takip altyapımız, gümrük uzmanlığımız ve sürdürülebilir filo ağımız ile müşterilerimize öngörülebilir teslimat deneyimi sağlıyoruz.</p>
+        </div>
+        <div class="values-grid">
+          <article class="info-card">
+            <div class="info-card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3 data-i18n="about.v1.title">Misyonumuz</h3>
+            <p data-i18n="about.v1.desc">KOBİ'lerden uluslararası markalara kadar her ölçekteki işletmenin sınır ötesi ticaretini hızlı, sigortalı ve izlenebilir lojistik süreçleriyle kolaylaştırmak.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 data-i18n="about.v2.title">Vizyonumuz</h3>
+            <p data-i18n="about.v2.desc">Karbon nötr taşıma rotaları ve yapay zeka destekli rota optimizasyonu ile Avrasya'nın en güvenilir ve çevre dostu lojistik köprüsü olmak.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 data-i18n="about.v3.title">Kalite ve Güvenlik</h3>
+            <p data-i18n="about.v3.desc">ISO 9001 ve IATA sertifikalı operasyon merkezlerimizde tüm gönderiler barkodlu izleme ve kapsamlı taşıma sigortası güvencesi altındadır.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="network-section" id="about">
+      <div class="container">
+        <div class="network-header">
+          <span class="section-label section-label-light">KÜRESEL VARLIĞIMIZ</span>
+          <h2>Sınırların Ötesinde, Kesintisiz Bağlantı.</h2>
+          <p>Lojistik ağımız <strong>altı kıtayı</strong> kapsayarak küresel ticaretin kalbi olan merkezleri hızlı, güvenilir ve sürdürülebilir rotalarla birbirine bağlar.</p>
+        </div>
+        <div class="network-highlights">
+          <div class="highlight-card">
+            <div class="highlight-number">48</div>
+            <div class="highlight-text">Global Dağıtım Merkezi</div>
+            <div class="highlight-sub">Avrupa, Asya ve Amerika genelinde</div>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-number">12</div>
+            <div class="highlight-text">Ana Ticaret Rotası</div>
+            <div class="highlight-sub">Günlük tarifeli doğrudan sevkiyat</div>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-number">6</div>
+            <div class="highlight-text">Kıta Kapsamı</div>
+            <div class="highlight-sub"><strong>120+ ülkede</strong> kapıdan kapıya teslim</div>
+          </div>
+
+          <div class="highlight-card">
+            <div class="highlight-number">7/24</div>
+            <div class="highlight-text">Kesintisiz Operasyon</div>
+            <div class="highlight-sub">Gerçek zamanlı filo ve transit takibi</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Yeni Bir Gönderi Başlatmaya Hazır mısınız?</h2>
+          <p>Güvenebileceğiniz güçlü ve kurumsal bir lojistik ortağı ile süreçlerinizi kolaylaştırın.</p>
+          <div class="cta-buttons">
+            <a href="teklif.html" class="btn btn-white" data-i18n="cta.btn.quote">Fiyat Teklifi Alın</a>
+            <a href="iletisim.html" class="btn btn-outline-white" data-i18n="cta.btn.contact">Bize Ulaşın</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">TUNA <span>EXPRESS</span></a>
+          <p class="footer-description">2011 yılından bu yana 120'den fazla ülkede kurumsal işletmelere ve bireylere güvenilir, yenilikçi ve zamanında teslimat çözümleri sunan uluslararası lojistik partneriniz.</p>
+        </div>
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h4>Hızlı Bağlantılar</h4>
+            <ul>
+              <li><a href="index.html">Ana Sayfa</a></li>
+              <li><a href="hakkimizda.html">Hakkımızda</a></li>
+              <li><a href="teklif.html">Fiyat Teklifi</a></li>
+              <li><a href="index.html#tracking">Kargo Takip</a></li>
+              <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Lojistik Hizmetleri</h4>
+            <ul>
+              <li><a href="teklif.html?service=express">Ekspres Teslimat</a></li>
+              <li><a href="teklif.html?service=economy">Uluslararası Taşımacılık</a></li>
+              <li><a href="teklif.html?service=business">Kurumsal Lojistik</a></li>
+              <li><a href="teklif.html?service=freight">Hava ve Deniz Kargo</a></li>
+              <li><a href="hakkimizda.html">Depolama ve Dağıtım</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Müşteri Hizmetleri</h4>
+            <ul>
+              <li><a href="index.html#tracking">Kargo Takip</a></li>
+              <li><a href="teklif.html">Fiyat Hesaplama</a></li>
+              <li><a href="iletisim.html">Yardım ve Destek</a></li>
+              <li><a href="iletisim.html">Hasar ve Sigorta</a></li>
+              <li><a href="hakkimizda.html">Hizmet Şartları</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>İletişim</h4>
+            <ul class="footer-contact">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Friedrichstra%C3%9Fe+112+10117+Berlin" target="_blank" rel="noopener noreferrer" class="contact-link" title="Google Haritalar'da aç">Friedrichstraße 112,<br />10117 Berlin, Almanya</a>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=B%C3%BCy%C3%BCkdere+Cad.+No+185+Levent+%C4%B0stanbul" target="_blank" rel="noopener noreferrer" class="contact-link" title="Google Haritalar'da aç">Büyükdere Cad. No: 185,<br />Levent, İstanbul, Türkiye</a>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+902128004500" class="contact-link">+90 (212) 800 45 00</a> / <a href="tel:+493012345678" class="contact-link">+49 30 1234 5678</a>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <a href="mailto:destek@tunaexpress.com" class="contact-link">destek@tunaexpress.com</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 TUNA EXPRESS Lojistik A.Ş. Tüm hakları saklıdır.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="tracking-modal-overlay" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+    <div class="tracking-modal">
+      <button class="tracking-modal-close" id="quoteModalClose" aria-label="Teklif formunu kapat">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="tracking-modal-header">
+        <h3 id="quoteModalTitle">Lojistik Fiyat Teklifi</h3>
+      </div>
+      <div class="tracking-modal-body">
+        <div class="fx-bar fx-bar-compact js-fx-bar">
+          <div class="fx-bar-top">
+            <div class="fx-controls">
+              <div class="fx-field">
+                <label for="fxCurrencyModal" data-i18n="fx.currency.label">Para Birimi</label>
+                <select id="fxCurrencyModal" class="fx-select js-fx-currency">
+                  <option value="TRY">TRY (₺)</option>
+                  <option value="EUR">EUR (€)</option>
+                  <option value="USD">USD ($)</option>
+                  <option value="GBP">GBP (£)</option>
+                  <option value="JPY">JPY (¥)</option>
+                </select>
+              </div>
+              <button type="button" class="fx-btn js-fx-refresh" data-i18n="fx.btn.refresh">Döviz Kurunu Güncelle</button>
+            </div>
+            <div class="fx-rate-pill js-fx-rate-pill">1 EUR = ...</div>
+          </div>
+          <div class="fx-status js-fx-status" role="status" aria-live="polite"></div>
+          <div class="fx-bar-bottom">
+            <div class="fx-meta">
+              <span class="js-fx-api-time"></span>
+              <span class="js-fx-fetch-time"></span>
+            </div>
+            <span class="fx-source-note js-fx-source" data-i18n="fx.source.note">Döviz kurları açık döviz API'sinden (fetch) yalnızca siz güncelle düğmesine bastığınızda çekilir.</span>
+          </div>
+        </div>
+        <form id="quoteForm" class="quote-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="quoteName">Adınız Soyadınız / Şirket Unvanı</label>
+              <input type="text" id="quoteName" class="form-input" placeholder="Örn: Ahmet Yılmaz" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="quoteEmail">E-posta Adresi</label>
+              <input type="email" id="quoteEmail" class="form-input" placeholder="ahmet@sirketiniz.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="quoteOrigin">Çıkış Noktası (Şehir / Ülke)</label>
+              <input type="text" id="quoteOrigin" class="form-input" placeholder="Örn: İstanbul, Türkiye" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="quoteDestination">Varış Noktası (Şehir / Ülke)</label>
+              <input type="text" id="quoteDestination" class="form-input" placeholder="Örn: Berlin, Almanya" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="quoteService">Hizmet Türü</label>
+              <select id="quoteService" class="form-select">
+                <option value="express">Uluslararası Ekspres Hava Kargo</option>
+                <option value="economy">Ekonomik Karayolu Taşımacılığı</option>
+                <option value="freight">Ağır Yük ve Konteyner Taşımacılığı</option>
+                <option value="business">Kurumsal Depolama ve Tedarik Zinciri</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="quoteWeight">Tahmini Ağırlık (kg)</label>
+              <input type="number" id="quoteWeight" class="form-input" placeholder="Örn: 5" min="0.1" step="0.1" required />
+            </div>
+          </div>
+          <div id="quoteFeedback" class="form-feedback" role="alert"></div>
+          <div id="quoteResult" class="quote-result-box" style="display: none;"></div>
+          <button type="submit" class="btn btn-primary btn-full" id="quoteSubmitBtn">Teklifi Hesapla &amp; Gönder</button>
+        </form>
+      </div>
+      <div class="tracking-modal-footer">
+        <p class="tracking-demo-note">Hesaplanan tutarlar tahmini navlun ve taşıma ücretleridir. Kesin teklif için temsilcimiz iletişime geçecektir.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="tracking-modal-overlay" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginModalTitle">
+    <div class="tracking-modal">
+      <button class="tracking-modal-close" id="loginModalClose" aria-label="Giriş formunu kapat">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="tracking-modal-header">
+        <h3 id="loginModalTitle">Giriş Yap</h3>
+      </div>
+      <div class="tracking-modal-body">
+        <form id="loginForm" class="quote-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="loginEmail">E-posta Adresi</label>
+            <input type="email" id="loginEmail" class="form-input" placeholder="ornek@email.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="loginPassword">Şifre</label>
+            <input type="password" id="loginPassword" class="form-input" placeholder="Şifrenizi girin" required />
+          </div>
+          <div class="auth-options">
+            <label class="auth-checkbox">
+              <input type="checkbox" id="loginRemember" /> Beni hatırla
+            </label>
+            <a href="iletisim.html" class="auth-forgot">Şifremi unuttum</a>
+          </div>
+          <div id="loginFeedback" class="form-feedback" role="alert"></div>
+          <button type="submit" class="btn btn-primary btn-full">Giriş Yap</button>
+          <p class="auth-switch">Hesabınız yok mu? <a href="#" id="switchToRegister">Hesap Oluştur</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="tracking-modal-overlay" id="registerModal" role="dialog" aria-modal="true" aria-labelledby="registerModalTitle">
+    <div class="tracking-modal">
+      <button class="tracking-modal-close" id="registerModalClose" aria-label="Kayıt formunu kapat">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="tracking-modal-header">
+        <h3 id="registerModalTitle">Hesap Oluştur</h3>
+      </div>
+      <div class="tracking-modal-body">
+        <form id="registerForm" class="quote-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="regName">Ad Soyad</label>
+              <input type="text" id="regName" class="form-input" placeholder="Ahmet Yılmaz" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="regEmail">E-posta Adresi</label>
+              <input type="email" id="regEmail" class="form-input" placeholder="ornek@email.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="regPhone">Telefon</label>
+              <input type="tel" id="regPhone" class="form-input" placeholder="+90 5XX XXX XX XX" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="regCompany">Şirket (Opsiyonel)</label>
+              <input type="text" id="regCompany" class="form-input" placeholder="Şirket unvanı" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="regPassword">Şifre</label>
+            <input type="password" id="regPassword" class="form-input" placeholder="En az 8 karakter" required minlength="8" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="regPasswordConfirm">Şifre Tekrar</label>
+            <input type="password" id="regPasswordConfirm" class="form-input" placeholder="Şifrenizi tekrar girin" required minlength="8" />
+          </div>
+          <div class="auth-options">
+            <label class="auth-checkbox">
+              <input type="checkbox" id="regTerms" required /> <a href="hakkimizda.html">Kullanım koşullarını</a> kabul ediyorum
+            </label>
+          </div>
+          <div id="registerFeedback" class="form-feedback" role="alert"></div>
+          <button type="submit" class="btn btn-primary btn-full">Hesap Oluştur</button>
+          <p class="auth-switch">Zaten hesabınız var mı? <a href="#" id="switchToLogin">Giriş Yap</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
