@@ -4,7 +4,7 @@
 
 # TUNA EXPRESS — Uluslararası Kargo ve Lojistik Web Sitesi
 
-Bu proje, **İstanbul Arel Üniversitesi Bilgisayar Programcılığı Programı Web Tasarım** dersi dönem sonu final projesi kapsamında hazırlanmıştır.
+Bu proje, **İstanbul Arel Üniversitesi Bilgisayar Programcılığı Programı Web Tasarımı** dersi dönem sonu final projesi kapsamında hazırlanmıştır.
 
 ---
 
