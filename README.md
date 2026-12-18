@@ -1,6 +1,10 @@
+> 🌐 **Canlı Site:** [tunagurcay.github.io/Tuna-Express](https://tunagurcay.github.io/Tuna-Express/)
+>
+> Projeyi kurulum yapmadan doğrudan tarayıcınızda inceleyebilirsiniz: kargo takibi, teklif hesaplama, şube arama ve iletişim formu çalışır durumdadır. Site GitHub Pages ile yayınlanmaktadır.
+
 # TUNA EXPRESS — Uluslararası Kargo ve Lojistik Web Sitesi
 
-Bu proje, **İstanbul Arel Üniversitesi Bilgisayar Programcılığı Programı Web Programlama** dersi dönem sonu final projesi kapsamında hazırlanmıştır.
+Bu proje, **İstanbul Arel Üniversitesi Bilgisayar Programcılığı Programı Web Tasarım** dersi dönem sonu final projesi kapsamında hazırlanmıştır.
 
 ---
 
